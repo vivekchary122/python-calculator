@@ -1,2 +1,2 @@
 # python-calculator
-mini calculator project about python
+calculator project about python
